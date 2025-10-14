@@ -15,7 +15,6 @@ import javax.inject.Singleton
 @Module
 @InstallIn(SingletonComponent::class)
 object AppModule {
-    //private const val MOCK_API_BASE_URL = "https://mockapi.io/projects/68e910e1f2707e6128cd67c5/"
     private const val MOCK_API_BASE_URL = "https://68ec8e70eff9ad3b1402597b.mockapi.io/"
     private const val AIRPORT_API_BASE_URL = "https://api-cert.ezycommerce.sabre.com/"
 

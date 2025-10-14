@@ -66,7 +66,7 @@ dependencies {
     ksp(libs.dagger.hilt.compiler)
     implementation(libs.hilt.navigation.compose)
     implementation(libs.okhttp.logging.interceptor)
-
+    implementation(libs.material.icons.extended)
     testImplementation(libs.mockito)
     testImplementation(libs.mockitoKotlin)
     testImplementation(libs.coroutinesTest)

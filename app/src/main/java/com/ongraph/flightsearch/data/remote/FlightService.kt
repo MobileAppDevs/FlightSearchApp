@@ -19,6 +19,6 @@ interface FlightService {
     suspend fun searchFlights(
         @Query("origin") origin: String,
         @Query("destination") destination: String,
-        @Query("date") date: String,
+        @Query("arrivalDate") date: String,
     ): Response<ResponseBody>
 }

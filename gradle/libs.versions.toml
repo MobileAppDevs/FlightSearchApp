@@ -46,6 +46,7 @@ mockito = { group = "org.mockito", name = "mockito-core", version.ref = "mockito
 mockitoKotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", version.ref = "mockitoKotlin" }
 coroutinesTest = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutinesTest" }
 assertj = { group = "org.assertj", name = "assertj-core", version.ref = "assertj" }
+material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
