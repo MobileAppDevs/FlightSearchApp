@@ -94,7 +94,7 @@ fun FlightScreen(viewModel: FlightViewModel = hiltViewModel()) {
                             selectedDate
                         )
                     )
-                }, // Placeholder for a real DatePicker logic
+                },
                 onSearchClicked = viewModel::searchFlights,
                 isLoading = uiState.isLoading
             )
@@ -359,7 +359,7 @@ fun FlightCard(flight: FlightDTOItem) {
             )
             Spacer(modifier = Modifier.height(8.dp))
             Text(
-                text = "Price: ${flight.price}",
+                text = "Price: Rs ${flight.price}",
                 style = MaterialTheme.typography.titleLarge,
                 color = MaterialTheme.colorScheme.primary
             )

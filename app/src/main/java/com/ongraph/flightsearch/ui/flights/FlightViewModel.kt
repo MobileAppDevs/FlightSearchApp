@@ -1,5 +1,7 @@
 package com.ongraph.flightsearch.ui.flights
 
+import android.os.Build
+import androidx.annotation.RequiresApi
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ongraph.flightsearch.data.model.AirportItemDTO
@@ -24,7 +26,11 @@ class FlightViewModel @Inject constructor(
 
     val selectedOrigin = MutableStateFlow<AirportItemDTO?>(null)
     val selectedDestination = MutableStateFlow<AirportItemDTO?>(null)
-    val selectedDate = MutableStateFlow("2025-10-30")
+
+    @RequiresApi(Build.VERSION_CODES.O)
+    val selectedDate = MutableStateFlow(
+        java.time.LocalDate.now().format(java.time.format.DateTimeFormatter.ofPattern("yyyy-MM-dd"))
+    )
 
     private val _uiState = MutableStateFlow(FlightSearchState())
     val uiState: StateFlow<FlightSearchState> = _uiState.asStateFlow()
@@ -34,6 +40,7 @@ class FlightViewModel @Inject constructor(
         loadAirports()
     }
 
+    @RequiresApi(Build.VERSION_CODES.O)
     fun onEvent(event: SearchScreenEvent) {
         when (event) {
             is SearchScreenEvent.OriginSelected -> handleOriginSelected(event.airport)
@@ -55,6 +62,7 @@ class FlightViewModel @Inject constructor(
         }
     }
 
+    @RequiresApi(Build.VERSION_CODES.O)
     fun searchFlights() {
         val origin = selectedOrigin.value?.code ?: return
         val destination = selectedDestination.value?.code ?: return
