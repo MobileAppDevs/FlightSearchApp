@@ -57,4 +57,9 @@ Approx 1 day.
   - `data/remote/` — Retrofit services
   - `data/model/` — DTOs and UI state models
 
+### 📱 App Screenshots
+
+![Home](docs/screenshots/home_screen.jpg)
+![Results](docs/screenshots/screen_result.jpg)
+
 
